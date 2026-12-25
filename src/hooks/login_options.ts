@@ -106,7 +106,7 @@ function patchLoginPage() {
 
 	if (loginOptions.hideDummy) {
 		sdk.patchFunction('LoginRun', {
-			'DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9);': '',
+			'DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9, { drawName: false });': '',
 		});
 
 		sdk.patchFunction('LoginDoNextThankYou', {
