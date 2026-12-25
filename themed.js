@@ -1997,7 +1997,7 @@ var Themed = (() => {
     const loginOptions = getLocalSettings().loginOptions;
     if (loginOptions.hideDummy) {
       G.patchFunction("LoginRun", {
-        "DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9);": ""
+        "DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9, { drawName: false });": ""
       });
       G.patchFunction("LoginDoNextThankYou", {
         "CharacterRelease(char, false);": "",
