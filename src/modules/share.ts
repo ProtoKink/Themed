@@ -99,6 +99,6 @@ export class ShareModule extends BaseModule {
 			Theme: getModule('ColorsModule').settings,
 			Settings: getModule('GlobalModule').settings,
 			ThemeVersion: modStorage.playerStorage.Version
-		});
+		}, target);
 	}
 }
