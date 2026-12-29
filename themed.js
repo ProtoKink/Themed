@@ -5514,7 +5514,7 @@ var Themed = (() => {
         Theme: B("ColorsModule").settings,
         Settings: B("GlobalModule").settings,
         ThemeVersion: p.playerStorage.Version
-      });
+      }, target);
     }
   };
   __name(_ShareModule, "ShareModule");
